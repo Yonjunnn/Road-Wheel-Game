@@ -19,10 +19,6 @@ This project was developed to explore and implement basic game development conce
 
 - **Construct 2** – 2D game development engine.
 
-## 📸 Game Preview
-
-![Road Wheel Game Preview](Road%20Wheel%20Game/Preview/Preview.png)
-
 ## 📂 Project Information
 
 | Information | Details |
