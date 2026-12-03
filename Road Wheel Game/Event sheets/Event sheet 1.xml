@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <event-block sid="205392602594686">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="712952171259461" type="System" />
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="11" name="Create revolute joint" sid="850723995432587" type="BODY">
+                    <param id="0" name="This image point">1</param>
+                    <param id="1" name="Object">RODA_DPN</param>
+                </action>
+                <action behavior="Physics" id="11" name="Create revolute joint" sid="442706942709521" type="BODY">
+                    <param id="0" name="This image point">2</param>
+                    <param id="1" name="Object">RODA_BLKNG</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="955740467017329">
+            <conditions>
+                <condition id="2" name="Key is down" sid="562785200324437" type="Keyboard">
+                    <param id="0" name="Key">39</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="1" name="Apply force towards position" sid="329523292440663" type="BODY">
+                    <param id="0" name="Force">-100</param>
+                    <param id="1" name="X">BODY.X</param>
+                    <param id="2" name="Y">BODY.Y</param>
+                    <param id="3" name="Image point">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="803540628181912">
+            <conditions>
+                <condition id="2" name="Key is down" sid="111767536864833" type="Keyboard">
+                    <param id="0" name="Key">37</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="1" name="Apply force towards position" sid="606486266305077" type="BODY">
+                    <param id="0" name="Force">75</param>
+                    <param id="1" name="X">BODY.X</param>
+                    <param id="2" name="Y">BODY.Y</param>
+                    <param id="3" name="Image point">1</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
